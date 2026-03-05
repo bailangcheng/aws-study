@@ -1,0 +1,15 @@
+---
+name: Amazon EBS
+category: storage
+frequency: 3
+purpose: EC2 用ブロックストレージ
+tags:
+  - label: EC2 永続ストレージ
+  - label: スナップショット対応
+    type: pro
+  - label: 単一 AZ 内のみ
+    type: con
+keywords: [EBS, ブロックストレージ, gp3, io1, io2, スナップショット, IOPS, スループット, 暗号化]
+---
+
+ボリュームタイプ（gp2/gp3 汎用、io1/io2 プロビジョンド IOPS、st1 スループット、sc1 コールド）の使い分けが頻出。スナップショット = S3 に保存・別リージョンにコピー可能。

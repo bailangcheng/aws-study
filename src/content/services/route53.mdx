@@ -1,0 +1,13 @@
+---
+name: Amazon Route 53
+category: networking
+frequency: 3
+purpose: マネージド DNS + ヘルスチェック + ルーティングポリシー
+tags:
+  - label: 7 種のルーティングポリシー
+  - label: ヘルスチェック + フェイルオーバー
+    type: pro
+keywords: [Route 53, DNS, ルーティング, Failover, Weighted, Latency, Geolocation, ヘルスチェック, ドメイン登録]
+---
+
+ルーティングポリシー 7 種（Simple / Weighted / Latency / Failover / Geolocation / Geoproximity / Multi-Value）の使い分けが頻出。**Alias レコード** = AWS リソース（ELB/CloudFront/S3）を指す DNS レコード（CNAME より推奨）。

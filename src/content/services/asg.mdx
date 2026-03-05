@@ -1,0 +1,14 @@
+---
+name: Auto Scaling Group (ASG)
+category: dr
+frequency: 3
+purpose: EC2 インスタンスの自動スケールと高可用性
+tags:
+  - label: 需要に応じた自動スケールイン/アウト
+    type: pro
+  - label: マルチ AZ 配置で高可用性
+    type: pro
+keywords: [ASG, Auto Scaling, スケールアウト, スケールイン, ヘルスチェック, ウォームアップ, クールダウン, スケーリングポリシー]
+---
+
+**スケーリングポリシー**（Target Tracking / Step / Simple / Scheduled）の使い分け。Target Tracking = 指定メトリクス（CPU 使用率等）を目標値に維持する最もシンプルな方法。ELB と組み合わせてヘルスチェックによる自動置換も可能。

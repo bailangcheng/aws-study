@@ -1,0 +1,12 @@
+---
+name: マルチ AZ アーキテクチャ
+category: dr
+frequency: 3
+purpose: 複数アベイラビリティゾーンを使った高可用性設計
+tags:
+  - label: AZ 障害時に自動フェイルオーバー
+    type: pro
+keywords: [Multi-AZ, 高可用性, HA, フェイルオーバー, RDS, ELB, ASG, アベイラビリティゾーン]
+---
+
+RDS Multi-AZ = 同期レプリケーション、障害時に自動フェイルオーバー（DR 目的）。Read Replica（非同期レプリケーション）とは目的が異なる。ELB + ASG + マルチ AZ が高可用性の基本パターン。

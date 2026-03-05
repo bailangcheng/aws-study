@@ -1,0 +1,16 @@
+---
+name: Amazon CloudFront
+category: networking
+frequency: 3
+purpose: グローバル CDN（エッジキャッシュ配信）
+tags:
+  - label: 静的/動的コンテンツ高速配信
+    type: pro
+  - label: S3/ALB/EC2 などをオリジンに設定可
+    type: pro
+  - label: AWS Shield Standard 付属
+    type: pro
+keywords: [CloudFront, CDN, エッジ, キャッシュ, HTTPS, S3, OAC, Lambda@Edge, 地理的制限]
+---
+
+**OAC（Origin Access Control）** = S3 バケットへのアクセスを CloudFront 経由のみに制限。**Lambda@Edge / CloudFront Functions** = エッジでのリクエスト/レスポンス加工。地理的制限（Geo Restriction）も頻出。

@@ -1,0 +1,18 @@
+---
+name: AWS Lambda
+category: compute
+frequency: 3
+purpose: サーバーレス関数実行（イベント駆動）
+tags:
+  - label: イベント駆動処理
+  - label: S3/SQS/SNS トリガー
+  - label: 呼び出し単位の課金
+    type: pro
+  - label: 最大実行 15 分
+    type: con
+  - label: コールドスタート遅延
+    type: con
+keywords: [Lambda, サーバーレス, Serverless, イベント駆動, API Gateway, DynamoDB, SQS, SNS, Lambda@Edge, コールドスタート]
+---
+
+イベント駆動 = Lambda が定番解答。API Gateway / S3 / DynamoDB / SQS / SNS との連携が超頻出。**Lambda@Edge** = CloudFront エッジノードで実行。

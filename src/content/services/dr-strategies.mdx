@@ -1,0 +1,11 @@
+---
+name: 災害対策（DR）戦略
+category: dr
+frequency: 2
+purpose: RTO/RPO 目標に応じた DR アーキテクチャの選択
+tags:
+  - label: Backup & Restore → Pilot Light → Warm Standby → Active/Active
+keywords: [DR, 災害対策, RTO, RPO, Backup and Restore, Pilot Light, Warm Standby, Multi-Site, Active/Active]
+---
+
+コストと RTO のトレードオフ：**Backup & Restore**（最低コスト・時間単位 RTO）→ **Pilot Light**（コアのみ稼働・数十分 RTO）→ **Warm Standby**（縮小版稼働・数分 RTO）→ **Multi-Site Active/Active**（最高コスト・ほぼ 0 秒 RTO）。

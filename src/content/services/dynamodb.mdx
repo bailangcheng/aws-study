@@ -1,0 +1,16 @@
+---
+name: Amazon DynamoDB
+category: database
+frequency: 3
+purpose: サーバーレス Key-Value / ドキュメント DB（超低レイテンシ）
+tags:
+  - label: ミリ秒以下のレイテンシ
+    type: pro
+  - label: サーバーレス・自動スケール
+    type: pro
+  - label: 複雑な JOIN が苦手
+    type: con
+keywords: [DynamoDB, NoSQL, Key-Value, サーバーレス, DAX, グローバルテーブル, TTL, ストリーム, オンデマンド]
+---
+
+**DAX** = DynamoDB Accelerator（インメモリキャッシュ、マイクロ秒レイテンシ）。**グローバルテーブル** = マルチリージョン・マルチアクティブレプリケーション。TTL でアイテムの自動削除が可能。

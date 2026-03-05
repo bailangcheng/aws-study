@@ -1,0 +1,14 @@
+---
+name: EC2 Spot Instances
+category: cost
+frequency: 2
+purpose: 未使用の EC2 キャパシティを最大 90% 割引で利用
+tags:
+  - label: 最大 90% コスト削減
+    type: pro
+  - label: 中断の可能性あり（2分前通知）
+    type: con
+keywords: [Spot, スポット, 中断, コスト削減, バッチ処理, 耐障害性, Spot Fleet, 中断耐性]
+---
+
+中断されても問題ないワークロード（バッチ処理・CI/CD・ML トレーニング）に最適。**Spot Fleet** = 複数インスタンスタイプ/AZ を組み合わせて中断リスクを軽減。本番 Web サーバーには不向き。

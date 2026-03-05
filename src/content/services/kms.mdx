@@ -1,0 +1,14 @@
+---
+name: AWS KMS
+category: security
+frequency: 3
+purpose: マネージド暗号化鍵管理サービス
+tags:
+  - label: AWS サービスとのシームレスな統合
+    type: pro
+  - label: 鍵のローテーション自動化
+    type: pro
+keywords: [KMS, CMK, 暗号化, 鍵管理, S3, EBS, RDS, CloudTrail, エンベロープ暗号化]
+---
+
+**CMK（Customer Managed Key）** = ユーザーが管理する鍵。**AWS Managed Key** = AWS が自動管理。エンベロープ暗号化（データキーを CMK で暗号化）が試験頻出。CloudHSM との違い：KMS は共有 HSM、CloudHSM は専用 HSM。

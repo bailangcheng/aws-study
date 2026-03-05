@@ -1,0 +1,13 @@
+---
+name: Amazon SQS
+category: integration
+frequency: 3
+purpose: マネージドメッセージキュー（疎結合アーキテクチャ）
+tags:
+  - label: スケーラブルな非同期処理
+    type: pro
+  - label: 標準キュー / FIFO キュー
+keywords: [SQS, キュー, 非同期, 疎結合, FIFO, Dead Letter Queue, 可視性タイムアウト, Long Polling]
+---
+
+**標準キュー** = 高スループット・最低1回配信・順序保証なし。**FIFO キュー** = 厳密な順序・正確に1回配信。**Dead Letter Queue** = 処理失敗メッセージの隔離。SQS vs SNS：SQS = キュー（1:1 プル型）、SNS = トピック（1:多 プッシュ型）。

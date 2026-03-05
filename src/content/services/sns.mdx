@@ -1,0 +1,14 @@
+---
+name: Amazon SNS
+category: integration
+frequency: 3
+purpose: 1対多メッセージ配信（Pub/Sub）
+tags:
+  - label: 複数サービスへ同時ブロードキャスト
+    type: pro
+  - label: SQS/Lambda/Email/HTTP 等に配信
+    type: pro
+keywords: [SNS, Pub/Sub, トピック, ブロードキャスト, メール通知, SMS, プッシュ通知, ファンアウト]
+---
+
+「1対多ブロードキャスト」「複数サービスへ同時通知」= SNS。**ファンアウトパターン** = SNS トピックに複数 SQS キューをサブスクライブし並列処理。

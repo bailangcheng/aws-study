@@ -1,0 +1,15 @@
+---
+name: Amazon EFS
+category: storage
+frequency: 2
+purpose: 複数 EC2 間で共有できるマネージドファイルシステム
+tags:
+  - label: 複数 EC2 同時マウント
+  - label: 自動スケール
+    type: pro
+  - label: EBS より高コスト
+    type: con
+keywords: [EFS, 共有ファイルシステム, NFS, Linux, 複数 EC2, マルチ AZ]
+---
+
+「複数の EC2 から同一ファイルを共有したい（Linux）」= EFS。NFS プロトコル。**Windows 共有は FSx for Windows を使用**。

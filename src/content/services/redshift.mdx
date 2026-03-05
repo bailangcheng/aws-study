@@ -1,0 +1,16 @@
+---
+name: Amazon Redshift
+category: database
+frequency: 2
+purpose: データウェアハウス（列指向・ペタバイト規模分析）
+tags:
+  - label: BI/分析クエリ最適化
+    type: pro
+  - label: S3 との直接クエリ（Spectrum）
+    type: pro
+  - label: OLAP 専用（OLTP 向けではない）
+    type: con
+keywords: [Redshift, データウェアハウス, DWH, BI, 分析, Spectrum, Redshift Serverless, 列指向]
+---
+
+OLAP（分析用）= Redshift、OLTP（トランザクション）= RDS/Aurora。**Redshift Spectrum** = S3 データを Redshift テーブルとして直接クエリ。
